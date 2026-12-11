@@ -1,0 +1,7 @@
+kind: regression
+dimensions: 1120
+folds: 5
+seed: 0
+estimator: ridge
+alpha: 10.0
+solver: svd

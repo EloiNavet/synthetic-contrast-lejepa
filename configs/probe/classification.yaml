@@ -1,0 +1,7 @@
+kind: classification
+dimensions: 1120
+folds: 5
+seed: 0
+estimator: logistic_regression
+C: 1.0
+max_iter: 1000

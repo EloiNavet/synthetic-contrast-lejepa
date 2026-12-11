@@ -1,0 +1,118 @@
+.gitignore	# Release documentation, packaging or tests
+ATTRIBUTION.md	# Release documentation, packaging or tests
+LICENSE	# Release documentation, packaging or tests
+PUBLIC_MANIFEST.txt	# Release inventory
+README.md	# Release documentation, packaging or tests
+configs/finetune/acute_stroke.yaml	# Fine-tuning and inference recipe
+configs/finetune/brain_age_t1.yaml	# Fine-tuning and inference recipe
+configs/finetune/brain_age_t2.yaml	# Fine-tuning and inference recipe
+configs/finetune/chronic_stroke.yaml	# Fine-tuning and inference recipe
+configs/finetune/diagnosis.yaml	# Fine-tuning and inference recipe
+configs/finetune/ms_lesions.yaml	# Fine-tuning and inference recipe
+configs/pretrain/real_t1.yaml	# Standalone pretraining recipe
+configs/pretrain/real_t1_morpho.yaml	# Standalone pretraining recipe
+configs/pretrain/synth.yaml	# Standalone pretraining recipe
+configs/pretrain/synth_morpho.yaml	# Standalone pretraining recipe
+configs/probe/classification.yaml	# Frozen probe recipe
+configs/probe/regression.yaml	# Frozen probe recipe
+configs/projects/synthetic_an/region_lut_133.json	# Ordered regional-target vocabulary
+docs/framework-overview-dark.svg	# Dark palette of Figure 1 for the README
+docs/framework-overview.svg	# Figure 1 from the manuscript, converted from the standalone PDF for the README
+docs/usage.md	# Input formats and reproduction commands linked from the README
+pyproject.toml	# Release documentation, packaging or tests
+scripts/make_toy_data.py	# Public entry point
+src/downstream/__init__.py	# Imported by src/inference/predict.py
+src/downstream/aggregation.py	# Imported by src/inference/predict.py
+src/downstream/bootstrap.py	# Imported by src/downstream/prediction_metrics.py
+src/downstream/embedding_transforms.py	# Imported by src/pipeline/run/linear_probe.py
+src/downstream/prediction_metrics.py	# Imported by src/downstream/score.py
+src/downstream/score.py	# Public entry point
+src/functional/__init__.py	# Imported by src/modules/synthetic/readout.py
+src/functional/checkpoint_roles.py	# Imported by src/pipeline/run/scientific_metric_checkpoint.py
+src/functional/class_weights.py	# Imported by src/modules/lightning_modules/clsreg_module.py
+src/functional/collate.py	# Imported by src/modules/data_modules/training.py
+src/functional/decorators.py	# Imported by src/functional/visualization.py
+src/functional/digest.py	# Imported by src/pipeline/run/pretrain_synthetic.py
+src/functional/display_geometry.py	# Imported by src/modules/lightning_modules/base_module.py
+src/functional/evaluation/__init__.py	# Imported by src/pipeline/run/scientific_metric_checkpoint.py
+src/functional/evaluation/cohorts.py	# Imported by src/pipeline/run/linear_probe.py
+src/functional/evaluation/experiment_contract.py	# Imported by src/pipeline/run/scientific_metric_checkpoint.py
+src/functional/evaluation/lesion_components.py	# Imported by src/downstream/score.py
+src/functional/evaluation/metric_specs.py	# Imported by src/downstream/prediction_metrics.py
+src/functional/evaluation/metrics.py	# Imported by src/pipeline/run/full_volume_validation.py
+src/functional/evaluation/seg_reduction.py	# Imported by src/pipeline/run/full_volume_validation.py
+src/functional/itk_affine.py	# Imported by src/functional/restitution.py
+src/functional/lr_scheduling.py	# Imported by src/modules/lightning_modules/base_module.py
+src/functional/metrics/__init__.py	# Imported by src/modules/lightning_modules/segmentation_module.py
+src/functional/metrics/utils.py	# Imported by src/modules/lightning_modules/segmentation_module.py
+src/functional/paths.py	# Imported by src/functional/protocols/synthetic_an.py
+src/functional/protocols/__init__.py	# Imported by src/pipeline/run/pretrain_synthetic.py
+src/functional/protocols/synthetic_an.py	# Imported by src/pipeline/run/pretrain_synthetic.py
+src/functional/representations.py	# Imported by src/modules/synthetic/readout.py
+src/functional/restitution.py	# Imported by src/inference/predict.py
+src/functional/reverse_preprocessing.py	# Imported by src/pipeline/run/full_volume_validation.py
+src/functional/utils.py	# Imported by src/pipeline/run/full_volume_validation.py
+src/functional/visualization.py	# Imported by src/modules/lightning_modules/base_module.py
+src/inference/__init__.py	# Imported by src/inference/embed.py
+src/inference/embed.py	# Public entry point
+src/inference/predict.py	# Public entry point
+src/modules/__init__.py	# Imported by src/pipeline/run/pretrain_synthetic.py
+src/modules/data_modules/__init__.py	# Imported by src/pipeline/run/pretrain_synthetic.py
+src/modules/data_modules/synthetic_pretraining.py	# Imported by src/pipeline/run/pretrain_synthetic.py
+src/modules/data_modules/training.py	# Imported by src/modules/data_modules/__init__.py
+src/modules/datasets/TrainDataset.py	# Imported by src/modules/data_modules/training.py
+src/modules/datasets/__init__.py	# Imported by src/modules/data_modules/training.py
+src/modules/lightning_modules/__init__.py	# Imported by src/modules/lightning_modules/ssl/lejepa/objective.py
+src/modules/lightning_modules/base_module.py	# Imported by src/modules/lightning_modules/lejepa.py
+src/modules/lightning_modules/clsreg_module.py	# Imported by src/pipeline/run/midl_finetune.py
+src/modules/lightning_modules/lejepa.py	# Imported by src/modules/lightning_modules/synthetic_lejepa.py
+src/modules/lightning_modules/segmentation_module.py	# Imported by src/pipeline/run/midl_finetune.py
+src/modules/lightning_modules/ssl/__init__.py	# Imported by src/modules/lightning_modules/ssl/lejepa/objective.py
+src/modules/lightning_modules/ssl/lejepa/__init__.py	# Imported by src/modules/lightning_modules/lejepa.py
+src/modules/lightning_modules/ssl/lejepa/objective.py	# Imported by src/modules/lightning_modules/ssl/lejepa/__init__.py
+src/modules/lightning_modules/ssl/metadata.py	# Imported by src/modules/lightning_modules/ssl/rng.py
+src/modules/lightning_modules/ssl/objectives/__init__.py	# Imported by src/modules/lightning_modules/ssl/lejepa/objective.py
+src/modules/lightning_modules/ssl/objectives/distributional/__init__.py	# Imported by src/modules/lightning_modules/ssl/lejepa/objective.py
+src/modules/lightning_modules/ssl/objectives/distributional/sigreg.py	# Imported by src/modules/lightning_modules/ssl/objectives/distributional/__init__.py
+src/modules/lightning_modules/ssl/objectives/invariance.py	# Imported by src/modules/lightning_modules/ssl/lejepa/objective.py
+src/modules/lightning_modules/ssl/projector.py	# Imported by src/modules/lightning_modules/ssl/lejepa/objective.py
+src/modules/lightning_modules/ssl/rng.py	# Imported by src/modules/synthetic/geometry.py
+src/modules/lightning_modules/synthetic_lejepa.py	# Imported by src/pipeline/run/pretrain_synthetic.py
+src/modules/networks/__init__.py	# Imported by src/pipeline/auto_configuration/pretrained.py
+src/modules/networks/resenc_unet.py	# Imported by src/pipeline/auto_configuration/pretrained.py
+src/modules/synthetic/__init__.py	# Imported by src/pipeline/run/pretrain_synthetic.py
+src/modules/synthetic/anatomy.py	# Imported by src/pipeline/run/pretrain_synthetic.py
+src/modules/synthetic/appearance.py	# Imported by src/modules/synthetic/dataset.py
+src/modules/synthetic/beta_control.py	# Imported by src/modules/lightning_modules/synthetic_lejepa.py
+src/modules/synthetic/dataset.py	# Imported by src/modules/data_modules/synthetic_pretraining.py
+src/modules/synthetic/geometry.py	# Imported by src/modules/synthetic/views.py
+src/modules/synthetic/initialization.py	# Imported by src/pipeline/run/pretrain_synthetic.py
+src/modules/synthetic/intensity_operators.py	# Imported by src/modules/synthetic/appearance.py
+src/modules/synthetic/readout.py	# Imported by src/pipeline/run/pretrain_synthetic.py
+src/modules/synthetic/spec.py	# Imported by src/pipeline/run/pretrain_synthetic.py
+src/modules/synthetic/targets.py	# Imported by src/modules/synthetic/views.py
+src/modules/synthetic/views.py	# Imported by src/modules/synthetic/dataset.py
+src/modules/transforms/__init__.py	# Imported by src/modules/datasets/TrainDataset.py
+src/modules/transforms/clamp.py	# Imported by src/modules/transforms/__init__.py
+src/modules/transforms/crop.py	# Imported by src/modules/transforms/__init__.py
+src/modules/transforms/normalize.py	# Imported by src/modules/datasets/TrainDataset.py
+src/modules/transforms/pad.py	# Imported by src/modules/transforms/__init__.py
+src/modules/transforms/presets/__init__.py	# Imported by src/pipeline/run/full_volume_validation.py
+src/modules/transforms/presets/train.py	# Imported by src/modules/transforms/presets/__init__.py
+src/modules/transforms/spacing.py	# Imported by src/modules/transforms/presets/train.py
+src/pipeline/__init__.py	# Imported by src/pipeline/run/scientific_metric_checkpoint.py
+src/pipeline/auto_configuration/__init__.py	# Imported by src/pipeline/run/midl_finetune.py
+src/pipeline/auto_configuration/pretrained.py	# Imported by src/pipeline/run/midl_finetune.py
+src/pipeline/run/__init__.py	# Imported by src/pipeline/run/scientific_metric_checkpoint.py
+src/pipeline/run/clsreg_scientific_metric.py	# Imported by src/pipeline/run/midl_finetune.py
+src/pipeline/run/distributed_counters.py	# Imported by src/pipeline/run/scientific_metric_checkpoint.py
+src/pipeline/run/finetune_cls.py	# Public entry point
+src/pipeline/run/finetune_reg.py	# Public entry point
+src/pipeline/run/finetune_seg.py	# Public entry point
+src/pipeline/run/full_volume_validation.py	# Imported by src/pipeline/run/midl_finetune.py
+src/pipeline/run/linear_probe.py	# Public entry point
+src/pipeline/run/midl_finetune.py	# Public entry point
+src/pipeline/run/pretrain_synthetic.py	# Public entry point
+src/pipeline/run/scientific_metric_checkpoint.py	# Imported by src/pipeline/run/midl_finetune.py
+src/pipeline/run/seg_validation_preflight.py	# Imported by src/pipeline/run/full_volume_validation.py
+uv.lock	# Release documentation, packaging or tests
