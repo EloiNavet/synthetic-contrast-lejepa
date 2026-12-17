@@ -1,0 +1,671 @@
+{
+  "schema": "synthetic-an-region-lut-v1",
+  "description": "The ordered AssemblyNet anatomical labels and external CSF (label 1).",
+  "regions": [
+    {
+      "index": 0,
+      "label_id": 1,
+      "name": "External CSF"
+    },
+    {
+      "index": 1,
+      "label_id": 4,
+      "name": "3rd Ventricle"
+    },
+    {
+      "index": 2,
+      "label_id": 11,
+      "name": "4th Ventricle"
+    },
+    {
+      "index": 3,
+      "label_id": 23,
+      "name": "Right Accumbens"
+    },
+    {
+      "index": 4,
+      "label_id": 30,
+      "name": "Left Accumbens"
+    },
+    {
+      "index": 5,
+      "label_id": 31,
+      "name": "Right Amygdala"
+    },
+    {
+      "index": 6,
+      "label_id": 32,
+      "name": "Left Amygdala"
+    },
+    {
+      "index": 7,
+      "label_id": 35,
+      "name": "Brainstem"
+    },
+    {
+      "index": 8,
+      "label_id": 36,
+      "name": "Right Caudate"
+    },
+    {
+      "index": 9,
+      "label_id": 37,
+      "name": "Left Caudate"
+    },
+    {
+      "index": 10,
+      "label_id": 38,
+      "name": "Right Cerebellum Exterior"
+    },
+    {
+      "index": 11,
+      "label_id": 39,
+      "name": "Left Cerebellum Exterior"
+    },
+    {
+      "index": 12,
+      "label_id": 40,
+      "name": "Right Cerebellum White Matter"
+    },
+    {
+      "index": 13,
+      "label_id": 41,
+      "name": "Left Cerebellum White Matter"
+    },
+    {
+      "index": 14,
+      "label_id": 44,
+      "name": "Right Cerebral White Matter"
+    },
+    {
+      "index": 15,
+      "label_id": 45,
+      "name": "Left Cerebral White Matter"
+    },
+    {
+      "index": 16,
+      "label_id": 47,
+      "name": "Right Hippocampus"
+    },
+    {
+      "index": 17,
+      "label_id": 48,
+      "name": "Left Hippocampus"
+    },
+    {
+      "index": 18,
+      "label_id": 49,
+      "name": "Right Inf Lat Vent"
+    },
+    {
+      "index": 19,
+      "label_id": 50,
+      "name": "Left Inf Lat Vent"
+    },
+    {
+      "index": 20,
+      "label_id": 51,
+      "name": "Right Lateral Ventricle"
+    },
+    {
+      "index": 21,
+      "label_id": 52,
+      "name": "Left Lateral Ventricle"
+    },
+    {
+      "index": 22,
+      "label_id": 55,
+      "name": "Right Pallidum"
+    },
+    {
+      "index": 23,
+      "label_id": 56,
+      "name": "Left Pallidum"
+    },
+    {
+      "index": 24,
+      "label_id": 57,
+      "name": "Right Putamen"
+    },
+    {
+      "index": 25,
+      "label_id": 58,
+      "name": "Left Putamen"
+    },
+    {
+      "index": 26,
+      "label_id": 59,
+      "name": "Right Thalamus"
+    },
+    {
+      "index": 27,
+      "label_id": 60,
+      "name": "Left Thalamus"
+    },
+    {
+      "index": 28,
+      "label_id": 61,
+      "name": "Right Ventral DC"
+    },
+    {
+      "index": 29,
+      "label_id": 62,
+      "name": "Left Ventral DC"
+    },
+    {
+      "index": 30,
+      "label_id": 71,
+      "name": "Lobules I-V"
+    },
+    {
+      "index": 31,
+      "label_id": 72,
+      "name": "Lobules VI-VII"
+    },
+    {
+      "index": 32,
+      "label_id": 73,
+      "name": "Lobules VIII-X"
+    },
+    {
+      "index": 33,
+      "label_id": 75,
+      "name": "Left Basal Forebrain"
+    },
+    {
+      "index": 34,
+      "label_id": 76,
+      "name": "Right Basal Forebrain"
+    },
+    {
+      "index": 35,
+      "label_id": 100,
+      "name": "Right anterior cingulate gyrus"
+    },
+    {
+      "index": 36,
+      "label_id": 101,
+      "name": "Left anterior cingulate gyrus"
+    },
+    {
+      "index": 37,
+      "label_id": 102,
+      "name": "Right anterior insula"
+    },
+    {
+      "index": 38,
+      "label_id": 103,
+      "name": "Left anterior insula"
+    },
+    {
+      "index": 39,
+      "label_id": 104,
+      "name": "Right anterior orbital gyrus"
+    },
+    {
+      "index": 40,
+      "label_id": 105,
+      "name": "Left anterior orbital gyrus"
+    },
+    {
+      "index": 41,
+      "label_id": 106,
+      "name": "Right angular gyrus"
+    },
+    {
+      "index": 42,
+      "label_id": 107,
+      "name": "Left angular gyrus"
+    },
+    {
+      "index": 43,
+      "label_id": 108,
+      "name": "Right calcarine cortex"
+    },
+    {
+      "index": 44,
+      "label_id": 109,
+      "name": "Left calcarine cortex"
+    },
+    {
+      "index": 45,
+      "label_id": 112,
+      "name": "Right central operculum"
+    },
+    {
+      "index": 46,
+      "label_id": 113,
+      "name": "Left central operculum"
+    },
+    {
+      "index": 47,
+      "label_id": 114,
+      "name": "Right cuneus"
+    },
+    {
+      "index": 48,
+      "label_id": 115,
+      "name": "Left cuneus"
+    },
+    {
+      "index": 49,
+      "label_id": 116,
+      "name": "Right entorhinal area"
+    },
+    {
+      "index": 50,
+      "label_id": 117,
+      "name": "Left entorhinal area"
+    },
+    {
+      "index": 51,
+      "label_id": 118,
+      "name": "Right frontal operculum"
+    },
+    {
+      "index": 52,
+      "label_id": 119,
+      "name": "Left frontal operculum"
+    },
+    {
+      "index": 53,
+      "label_id": 120,
+      "name": "Right frontal pole"
+    },
+    {
+      "index": 54,
+      "label_id": 121,
+      "name": "Left frontal pole"
+    },
+    {
+      "index": 55,
+      "label_id": 122,
+      "name": "Right fusiform gyrus"
+    },
+    {
+      "index": 56,
+      "label_id": 123,
+      "name": "Left fusiform gyrus"
+    },
+    {
+      "index": 57,
+      "label_id": 124,
+      "name": "Right gyrus rectus"
+    },
+    {
+      "index": 58,
+      "label_id": 125,
+      "name": "Left gyrus rectus"
+    },
+    {
+      "index": 59,
+      "label_id": 128,
+      "name": "Right inf. occipital gyrus"
+    },
+    {
+      "index": 60,
+      "label_id": 129,
+      "name": "Left inf. occipital gyrus"
+    },
+    {
+      "index": 61,
+      "label_id": 132,
+      "name": "Right inf. temporal gyrus"
+    },
+    {
+      "index": 62,
+      "label_id": 133,
+      "name": "Left inf. temporal gyrus"
+    },
+    {
+      "index": 63,
+      "label_id": 134,
+      "name": "Right lingual gyrus"
+    },
+    {
+      "index": 64,
+      "label_id": 135,
+      "name": "Left lingual gyrus"
+    },
+    {
+      "index": 65,
+      "label_id": 136,
+      "name": "Right lateral orbital gyrus"
+    },
+    {
+      "index": 66,
+      "label_id": 137,
+      "name": "Left lateral orbital gyrus"
+    },
+    {
+      "index": 67,
+      "label_id": 138,
+      "name": "Right middle cingulate gyrus"
+    },
+    {
+      "index": 68,
+      "label_id": 139,
+      "name": "Left middle cingulate gyrus"
+    },
+    {
+      "index": 69,
+      "label_id": 140,
+      "name": "Right medial frontal cortex"
+    },
+    {
+      "index": 70,
+      "label_id": 141,
+      "name": "Left medial frontal cortex"
+    },
+    {
+      "index": 71,
+      "label_id": 142,
+      "name": "Right middle frontal gyrus"
+    },
+    {
+      "index": 72,
+      "label_id": 143,
+      "name": "Left middle frontal gyrus"
+    },
+    {
+      "index": 73,
+      "label_id": 144,
+      "name": "Right middle occipital gyrus"
+    },
+    {
+      "index": 74,
+      "label_id": 145,
+      "name": "Left middle occipital gyrus"
+    },
+    {
+      "index": 75,
+      "label_id": 146,
+      "name": "Right medial orbital gyrus"
+    },
+    {
+      "index": 76,
+      "label_id": 147,
+      "name": "Left medial orbital gyrus"
+    },
+    {
+      "index": 77,
+      "label_id": 148,
+      "name": "Right postcentral gyrus medial segment"
+    },
+    {
+      "index": 78,
+      "label_id": 149,
+      "name": "Left postcentral gyrus medial segment"
+    },
+    {
+      "index": 79,
+      "label_id": 150,
+      "name": "Right precentral gyrus medial segment"
+    },
+    {
+      "index": 80,
+      "label_id": 151,
+      "name": "Left precentral gyrus medial segment"
+    },
+    {
+      "index": 81,
+      "label_id": 152,
+      "name": "Right sup. frontal gyrus medial segment"
+    },
+    {
+      "index": 82,
+      "label_id": 153,
+      "name": "Left sup. frontal gyrus medial segment"
+    },
+    {
+      "index": 83,
+      "label_id": 154,
+      "name": "Right middle temporal gyrus"
+    },
+    {
+      "index": 84,
+      "label_id": 155,
+      "name": "Left middle temporal gyrus"
+    },
+    {
+      "index": 85,
+      "label_id": 156,
+      "name": "Right occipital pole"
+    },
+    {
+      "index": 86,
+      "label_id": 157,
+      "name": "Left occipital pole"
+    },
+    {
+      "index": 87,
+      "label_id": 160,
+      "name": "Right occipital fusiform gyrus"
+    },
+    {
+      "index": 88,
+      "label_id": 161,
+      "name": "Left occipital fusiform gyrus"
+    },
+    {
+      "index": 89,
+      "label_id": 162,
+      "name": "Right opercular inf. frontal gyrus"
+    },
+    {
+      "index": 90,
+      "label_id": 163,
+      "name": "Left opercular inf. frontal gyrus"
+    },
+    {
+      "index": 91,
+      "label_id": 164,
+      "name": "Right orbital inf. frontal gyrus"
+    },
+    {
+      "index": 92,
+      "label_id": 165,
+      "name": "Left orbital inf. frontal gyrus"
+    },
+    {
+      "index": 93,
+      "label_id": 166,
+      "name": "Right posterior cingulate gyrus"
+    },
+    {
+      "index": 94,
+      "label_id": 167,
+      "name": "Left posterior cingulate gyrus"
+    },
+    {
+      "index": 95,
+      "label_id": 168,
+      "name": "Right precuneus"
+    },
+    {
+      "index": 96,
+      "label_id": 169,
+      "name": "Left precuneus"
+    },
+    {
+      "index": 97,
+      "label_id": 170,
+      "name": "Right parahippocampal gyrus"
+    },
+    {
+      "index": 98,
+      "label_id": 171,
+      "name": "Left parahippocampal gyrus"
+    },
+    {
+      "index": 99,
+      "label_id": 172,
+      "name": "Right posterior insula"
+    },
+    {
+      "index": 100,
+      "label_id": 173,
+      "name": "Left posterior insula"
+    },
+    {
+      "index": 101,
+      "label_id": 174,
+      "name": "Right parietal operculum"
+    },
+    {
+      "index": 102,
+      "label_id": 175,
+      "name": "Left parietal operculum"
+    },
+    {
+      "index": 103,
+      "label_id": 176,
+      "name": "Right postcentral gyrus"
+    },
+    {
+      "index": 104,
+      "label_id": 177,
+      "name": "Left postcentral gyrus"
+    },
+    {
+      "index": 105,
+      "label_id": 178,
+      "name": "Right posterior orbital gyrus"
+    },
+    {
+      "index": 106,
+      "label_id": 179,
+      "name": "Left posterior orbital gyrus"
+    },
+    {
+      "index": 107,
+      "label_id": 180,
+      "name": "Right planum polare"
+    },
+    {
+      "index": 108,
+      "label_id": 181,
+      "name": "Left planum polare"
+    },
+    {
+      "index": 109,
+      "label_id": 182,
+      "name": "Right precentral gyrus"
+    },
+    {
+      "index": 110,
+      "label_id": 183,
+      "name": "Left precentral gyrus"
+    },
+    {
+      "index": 111,
+      "label_id": 184,
+      "name": "Right planum temporale"
+    },
+    {
+      "index": 112,
+      "label_id": 185,
+      "name": "Left planum temporale"
+    },
+    {
+      "index": 113,
+      "label_id": 186,
+      "name": "Right subcallosal area"
+    },
+    {
+      "index": 114,
+      "label_id": 187,
+      "name": "Left subcallosal area"
+    },
+    {
+      "index": 115,
+      "label_id": 190,
+      "name": "Right sup. frontal gyrus"
+    },
+    {
+      "index": 116,
+      "label_id": 191,
+      "name": "Left sup. frontal gyrus"
+    },
+    {
+      "index": 117,
+      "label_id": 192,
+      "name": "Right supplementary motor cortex"
+    },
+    {
+      "index": 118,
+      "label_id": 193,
+      "name": "Left supplementary motor cortex"
+    },
+    {
+      "index": 119,
+      "label_id": 194,
+      "name": "Right supramarginal gyrus"
+    },
+    {
+      "index": 120,
+      "label_id": 195,
+      "name": "Left supramarginal gyrus"
+    },
+    {
+      "index": 121,
+      "label_id": 196,
+      "name": "Right sup. occipital gyrus"
+    },
+    {
+      "index": 122,
+      "label_id": 197,
+      "name": "Left sup. occipital gyrus"
+    },
+    {
+      "index": 123,
+      "label_id": 198,
+      "name": "Right sup. parietal lobule"
+    },
+    {
+      "index": 124,
+      "label_id": 199,
+      "name": "Left sup. parietal lobule"
+    },
+    {
+      "index": 125,
+      "label_id": 200,
+      "name": "Right sup. temporal gyrus"
+    },
+    {
+      "index": 126,
+      "label_id": 201,
+      "name": "Left sup. temporal gyrus"
+    },
+    {
+      "index": 127,
+      "label_id": 202,
+      "name": "Right temporal pole"
+    },
+    {
+      "index": 128,
+      "label_id": 203,
+      "name": "Left temporal pole"
+    },
+    {
+      "index": 129,
+      "label_id": 204,
+      "name": "Right triangular inf. frontal gyrus"
+    },
+    {
+      "index": 130,
+      "label_id": 205,
+      "name": "Left triangular inf. frontal gyrus"
+    },
+    {
+      "index": 131,
+      "label_id": 206,
+      "name": "Right transverse temporal gyrus"
+    },
+    {
+      "index": 132,
+      "label_id": 207,
+      "name": "Left transverse temporal gyrus"
+    }
+  ]
+}

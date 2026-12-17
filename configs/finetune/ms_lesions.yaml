@@ -1,0 +1,29 @@
+kind: segmentation
+seed: 42
+input_channels: 1
+classes: 2
+spatial_size:
+- 128
+- 128
+- 128
+network:
+  _target_: modules.networks.resenc_unet.resenc_unet_b
+  dimensions: 3D
+  deep_supervision: false
+optimizer: AdamW
+learning_rate: 0.0001
+weight_decay: 0.01
+batch_size: 1
+updates_per_epoch: 40
+epochs: 320
+warmup_epochs: 32
+decoder_warmup_epochs: 4
+validate_every_epochs: 40
+selection:
+  metric: val/full_volume_dsc_fg_mean
+  mode: max
+precision: 16-mixed
+num_workers: 40
+aggregation: logit_mean
+p_oversample_foreground: 0.33
+wandb: false

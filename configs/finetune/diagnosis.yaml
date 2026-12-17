@@ -1,0 +1,33 @@
+kind: classification
+seed: 42
+input_channels: 1
+classes: 7
+spatial_size:
+- 192
+- 224
+- 192
+network:
+  _target_: modules.networks.resenc_unet.resenc_unet_b_clsreg
+  dimensions: 3D
+  encoder_pool: avg
+  dropout_op_kwargs:
+    encoder_dropout_rate: 0.0
+    decoder_dropout_rate: 0.0
+    inplace: true
+optimizer: AdamW
+learning_rate: 0.0001
+weight_decay: 0.01
+batch_size: 1
+updates_per_epoch: 80
+epochs: 400
+warmup_epochs: 40
+decoder_warmup_epochs: 0
+validate_every_epochs: 20
+selection:
+  metric: val/auroc_macro
+  mode: max
+precision: 16-mixed
+num_workers: 8
+aggregation: logit_mean
+p_oversample_foreground: null
+wandb: false

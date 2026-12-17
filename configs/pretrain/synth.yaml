@@ -1,0 +1,125 @@
+arm: synth
+network:
+  _target_: modules.networks.resenc_unet.resenc_unet_b_ssl
+  dimensions: 3D
+  use_skip_connections: false
+  head_out_dim: 256
+  head_hidden_dim: 512
+  num_modalities: 15
+  modality_embedding_dim: 64
+  modality_conditioning: false
+  decoder_modality_conditioning: false
+  stage2_decoder_enabled: false
+  h_global_layer_norm: false
+  input_channels: 1
+  output_channels: 1
+optimizer:
+  name: AdamW
+  learning_rate: 0.0001
+  weight_decay: 3.0e-05
+  weight_decay_grouping: all_parameters
+initialization:
+  seed: 20261022
+  redraw_projector_output: true
+ssl:
+  objective: lejepa
+  lejepa:
+    feature_level: -1
+    collapse_std_threshold: 0.01
+    abort_on_nonfinite: true
+    proj_dim: 32
+    projector_hidden_dim: 1024
+    lambda_reg: 0.1
+    encoder_health:
+      enabled: true
+    invariance_reference: global_views
+  regularizer:
+    kind: sigreg
+    statistic: gathered
+    directions: seeded_shared
+    quadrature: half_domain
+    domain_max: 3.0
+    knots: 17
+    direction_dtype: float32
+    num_slices: 256
+    min_global_batch: 16
+views:
+  kind: synthetic_multicontrast_3d
+  num_views: 16
+  num_val_views: 16
+  output_size:
+  - 160
+  - 160
+  - 160
+  n_contrasts: 4
+  locals_per_contrast: 3
+  global:
+    output_size:
+    - 160
+    - 160
+    - 160
+    margin: 0.05
+  local:
+    crop_voxels: 64
+    output_size:
+    - 64
+    - 64
+    - 64
+    min_foreground_fraction: 0.8
+    max_pairwise_overlap: 0.5
+    diversity_attempts: 64
+  geometry:
+    canvas:
+    - 224
+    - 256
+    - 224
+    p_rotation: 1.0
+    rotation_degrees: 15.0
+    p_scaling: 1.0
+    scaling:
+    - 0.9
+    - 1.1
+    isotropic_scaling: true
+    p_elastic: 0.3
+    elastic_scale:
+    - 0.03
+    - 0.06
+    elastic_magnitude:
+    - 0.0
+    - 4.0
+    attempts: 3
+  appearance:
+    blur_sigma:
+    - 0.5
+    - 1.5
+  validation_seed: 20261017
+  source: synth
+morphometric:
+  output: linear
+  huber_delta: 0.01
+  beta_vol: 0.0
+  head_lr_fraction: 0.1
+training:
+  seed: 20261104
+  batch_size: 16
+  devices: 4
+  steps: 46875
+  warmup_steps: 4688
+  checkpoint_every_n_steps: 3125
+  val_every_n_steps: 3125
+  val_batch_size: 20
+  precision: 16-mixed
+  encoder_chunk_size: 4
+  activation_checkpointing: true
+  num_workers: 32
+  prefetch_factor: 2
+  bank_draws_per_subject: 1
+  log_every_n_steps: 10
+  train_anatomies: 5000
+  validation_anatomies: 500
+  view_dtype: float16
+calibration:
+  train_steps: 100
+  init_fraction: 0.1
+  head_seed: 3
+wandb: false
