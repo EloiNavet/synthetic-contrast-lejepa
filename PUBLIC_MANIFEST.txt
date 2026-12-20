@@ -1,6 +1,7 @@
 .gitignore	# Release documentation, packaging or tests
 ATTRIBUTION.md	# Release documentation, packaging or tests
 LICENSE	# Release documentation, packaging or tests
+LICENSE-APACHE	# Release documentation, packaging or tests
 PUBLIC_MANIFEST.txt	# Release inventory
 README.md	# Release documentation, packaging or tests
 configs/finetune/acute_stroke.yaml	# Fine-tuning and inference recipe

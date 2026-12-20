@@ -18,9 +18,9 @@ uv sync --locked
 uv run --locked python scripts/make_toy_data.py --out example
 ```
 
-Use volumes affinely registered to the BrainWeb template in MNI space (181 × 217 × 181 voxels at 1 mm). The [reproduction guide](docs/usage.md) covers input formats, the four pretraining recipes, and downstream evaluation.
+Use volumes affinely registered to the BrainWeb template in MNI space (181 × 217 × 181 voxels at 1 mm). The [AssemblyNet Docker image](https://github.com/volBrain-net/AssemblyNet) produces them from a T1w image. The [reproduction guide](docs/usage.md) covers input formats, the four pretraining recipes, and downstream evaluation.
 
-Dataset preprocessing and synthetic contrast generation are outside the scope of this release.
+Synthetic contrast generation is outside the scope of this release.
 
 ## Pretrained weights
 
@@ -42,4 +42,4 @@ uv run --locked python -m inference.embed --image t1.nii.gz --checkpoint synth-v
 
 The paper is under review. The citation will be added here once it is published.
 
-The code is licensed under [Apache-2.0](LICENSE), and the pretrained weights under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). See [Attribution](ATTRIBUTION.md) for upstream sources.
+The code is licensed for non-commercial research use under the [Synthetic Contrast LeJEPA licence](LICENSE), except the code derived from Apache-2.0 projects, which keeps the [Apache-2.0](LICENSE-APACHE) terms (see [Attribution](ATTRIBUTION.md)). The pretrained weights are licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/).

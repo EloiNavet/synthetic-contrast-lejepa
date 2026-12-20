@@ -4,7 +4,8 @@ version = "0.1.0"
 description = "LeJEPA pretraining and transfer with aligned 3D MRI"
 readme = "README.md"
 requires-python = ">=3.11,<3.13"
-license = "Apache-2.0"
+license = "LicenseRef-Synthetic-Contrast-LeJEPA AND Apache-2.0"
+license-files = ["LICENSE", "LICENSE-APACHE"]
 dependencies = [
   "batchgeneratorsv2==0.3.5",
   "gardening_tools==0.3.5",
@@ -27,7 +28,7 @@ dependencies = [
 wandb = ["wandb==0.29.0"]
 
 [build-system]
-requires = ["setuptools>=75.8", "wheel>=0.45"]
+requires = ["setuptools>=77", "wheel>=0.45"]
 build-backend = "setuptools.build_meta"
 
 [tool.setuptools]
